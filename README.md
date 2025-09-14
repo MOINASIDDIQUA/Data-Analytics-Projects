@@ -1,5 +1,4 @@
 # Data-Analytics-Projects
-Business Intelligence & Data Analysis Project:
 
 This repository contains a series of data analysis projects using Jupyter Notebooks to derive actionable business intelligence from various datasets. Each notebook focuses on a specific dataset and a unique analytical objective.
 
