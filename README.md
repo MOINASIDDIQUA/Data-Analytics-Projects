@@ -18,7 +18,7 @@ Project Structure:
 This repository is organized into four main analysis sub-projects, each represented by a dedicated Jupyter Notebook.
 
 
-Notebook 1: Furniture Sales Insights
+Notebook 1: Furniture Sales Insights  
 Objective: To build a machine learning model that classifies a product as a "high-seller" or "low-seller" and to determine if the discount percentage is a key factor in this classification.
 
 Requirements:
@@ -40,7 +40,7 @@ Key Findings: Key indicators of fake accounts identified through EDA and the mod
 - Generic usernames or names that match the username.
 This model can be a valuable tool for Instagram to improve platform integrity.
 
-Notebook 3: Laptop Price Estimator
+Notebook 3: Laptop Price Estimator  
 Objective: To develop a competitive pricing and inventory strategy for an electronics retailer. By analyzing the key features that drive laptop prices, this project aims to build a model that recommends optimal price points to maximize profit margins and identify underpriced or overpriced stock.
 
 Requirements:  
@@ -50,7 +50,7 @@ Tools: Python libraries including Pandas, NumPy, Matplotlib, Seaborn, and scikit
 Key Findings:Our model, with a high **R-squared score**, provides a strong basis for a data-driven pricing strategy.
 
 
-Notebook 4: HR Analytics
+Notebook 4: HR Analytics  
 Objective: To develop a targeted employee retention framework by creating a "flight risk" score. This project aims to not only predict attrition but also to segment employees into high, medium, and low-risk tiers. 
 
 Requirements:
