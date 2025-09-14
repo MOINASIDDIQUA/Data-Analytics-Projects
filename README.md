@@ -27,7 +27,7 @@ Tools: Python libraries including Pandas for data manipulation, and Matplotlib a
 
 Key Findings: Look for discount_percentage in the top features. If it's ranked highly, you can conclude that discounts are a significant driver of sales. If it's ranked low, other factors like the product type (identified by words in the title) or the final price are more influential.
 
-Notebook 2: Instagram Account Classifier
+Notebook 2: Instagram Account Classifier  
 Objective: To develop a machine learning model that can proactively identify and flag fake or spammer accounts on Instagram with high accuracy. 
 
 Requirements: 
